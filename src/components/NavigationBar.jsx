@@ -1,5 +1,5 @@
 import React from 'react'
-
+import{Link} from 'react-router-dom'
 function NavigationBar() {
   return (
     <div>
@@ -11,9 +11,10 @@ function NavigationBar() {
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <a class="nav-link active" aria-current="page" href="/">AddEmployee</a>
-        <a class="nav-link" href="/search">SearchEmployee</a>
-        <a class="nav-link" href="/delete">Delete Employee</a>
+        <Link class="nav-link active" aria-current="page" to="/">AddEmployee</Link>
+        <Link class="nav-link" to="/search">SearchEmployee</Link>
+        <Link class="nav-link" to="/delete">Delete Employee</Link>
+        <Link class="nav-link" to="/Viewall">Viewall Employee</Link>
         
       </div>
     </div>

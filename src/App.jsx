@@ -6,6 +6,7 @@ import './App.css'
 import AddEmployee from './components/AddEmployee'
 import SearchEmployee from './components/SearchEmployee'
 import DeletEmployee from './components/DeletEmployee'
+import ViewallEmployee from './components/viewallEmployee'
 import{BrowserRouter,Routes,Route} from 'react-router-dom'
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       <Route path="/" element={<AddEmployee />} />
       <Route path="/search" element={<SearchEmployee />} />
       <Route path="/delete" element={<DeletEmployee />} />
+      <Route path="/Viewall" element={<ViewallEmployee />} />
     </Routes>    
 </BrowserRouter>
   
